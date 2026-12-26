@@ -1,0 +1,6 @@
+{
+  "name": "سرعة البرق",
+  "description": "لعبة سباق سيارات سريعة على الطرق السريعة مع نيترو وتجاوزات قريبة ومرآب سيارات",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
